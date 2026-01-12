@@ -1,0 +1,113 @@
+﻿@model ProductVM
+
+<div class="container-fluid py-4">
+    <div class="row mb-4">
+        <div class="col-12 d-flex justify-content-between align-items-center">
+            <h2 class="fw-bold text-secondary mb-0">
+                <i class="fas fa-plus-circle me-2 text-primary"></i>Create New Product
+            </h2>
+            <a asp-action="Index" class="btn btn-outline-secondary shadow-sm">
+                <i class="fas fa-arrow-left me-1"></i> Back to List
+            </a>
+        </div>
+    </div>
+
+    <div class="card shadow border-0 rounded-3">
+        <div class="card-body p-4 p-md-5">
+            <form asp-action="Create" method="post" enctype="multipart/form-data">
+
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger border-0 shadow-sm" role="alert"></div>
+
+                <div class="row">
+                    <div class="col-lg-8 border-end pr-lg-4">
+                        <div class="mb-4">
+                            <label asp-for="Title" class="form-label fw-semibold text-dark">Product Name</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light border-end-0"><i class="fas fa-tag text-muted"></i></span>
+                                <input asp-for="Title" class="form-control border-start-0 bg-light-focus" placeholder="Enter product title..." />
+                            </div>
+                            <span asp-validation-for="Title" class="text-danger small fw-bold mt-1 d-block"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Description" class="form-label fw-semibold text-dark">Description</label>
+                            <textarea asp-for="Description" rows="6" class="form-control bg-light-focus" placeholder="Detailed description of the product..."></textarea>
+                            <span asp-validation-for="Description" class="text-danger small fw-bold mt-1 d-block"></span>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 ps-lg-4 mt-4 mt-lg-0">
+                        <div class="mb-4">
+                            <label asp-for="Price" class="form-label fw-semibold text-dark">Price ($)</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light border-end-0"><i class="fas fa-dollar-sign text-muted"></i></span>
+                                <input asp-for="Price" type="number" step="0.01" class="form-control border-start-0 bg-light-focus" placeholder="0.00" />
+                            </div>
+                            <span asp-validation-for="Price" class="text-danger small fw-bold mt-1 d-block"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Image" class="form-label fw-semibold text-dark">Product Image</label>
+                            <div class="card border-dashed p-3 text-center bg-light">
+                                <i class="fas fa-cloud-upload-alt fa-2x text-primary mb-2"></i>
+                                <input asp-for="Image" class="form-control form-control-sm shadow-none" accept="image/*" />
+                                <div class="form-text mt-2 small text-muted">Upload high-quality images (max 2MB)</div>
+                            </div>
+                            <span asp-validation-for="Image" class="text-danger small fw-bold mt-1 d-block"></span>
+                        </div>
+
+                        <div class="row mb-4">
+                            <div class="col-6">
+                                <label asp-for="StarCount" class="form-label fw-semibold text-dark small">Stars (0-5)</label>
+                                <input asp-for="StarCount" type="number" min="0" max="5" class="form-control bg-light-focus" />
+                                <span asp-validation-for="StarCount" class="text-danger small d-block"></span>
+                            </div>
+                            <div class="col-6">
+                                <label asp-for="ReviewCount" class="form-label fw-semibold text-dark small">Reviews</label>
+                                <input asp-for="ReviewCount" type="number" class="form-control bg-light-focus" />
+                                <span asp-validation-for="ReviewCount" class="text-danger small d-block"></span>
+                            </div>
+                        </div>
+
+                        <hr />
+
+                        <div class="d-grid gap-2 pt-2">
+                            <button type="submit" class="btn btn-primary btn-lg shadow-sm">
+                                <i class="fas fa-save me-2"></i>Save Product
+                            </button>
+                            <button type="reset" class="btn btn-light btn-sm text-muted mt-2">Reset Form</button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<style>
+    .bg-light-focus:focus {
+        background-color: #fff !important;
+        border-color: #0d6efd;
+        box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, .10);
+        transition: 0.3s;
+    }
+
+    .border-dashed {
+        border: 2px dashed #dee2e6 !important;
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+
+        .border-dashed:hover {
+            border-color: #0d6efd !important;
+            background-color: #f8f9fa !important;
+        }
+
+    .card {
+        border-radius: 15px;
+    }
+
+    .input-group-text {
+        border: 1px solid #ced4da;
+    }
+</style>

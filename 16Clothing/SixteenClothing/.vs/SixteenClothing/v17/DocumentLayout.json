@@ -1,0 +1,359 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\viewmodels\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\viewmodels\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\contexts\\sixteenclothingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\contexts\\sixteenclothingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\sixteenclothing.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\sixteenclothing.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|c:\\users\\admin\\desktop\\sixteen clothing website\\16clothing\\sixteenclothing\\sixteenclothing\\migrations\\20260112062126_addproductstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{600A6A3F-E424-4B39-A705-4BF7A88E9884}|SixteenClothing\\SixteenClothing.csproj|solutionrelative:sixteenclothing\\migrations\\20260112062126_addproductstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SixteenClothing\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SixteenClothing\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T21:35:45.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SixteenClothing\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SixteenClothing\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T21:32:54.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "SixteenClothing\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Models\\Product.cs",
+              "RelativeToolTip": "SixteenClothing\\Models\\Product.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T05:53:28.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "SixteenClothing\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "SixteenClothing\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAACcAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T05:01:54.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SixteenClothing\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SixteenClothing\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T04:51:21.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "SixteenClothing\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "SixteenClothing\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T05:11:05.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "SixteenClothing\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "SixteenClothing\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T05:00:54.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "SixteenClothing\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "SixteenClothing\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAASwAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T05:01:12.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductVM.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\ViewModels\\ProductVM.cs",
+              "RelativeDocumentMoniker": "SixteenClothing\\ViewModels\\ProductVM.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\ViewModels\\ProductVM.cs",
+              "RelativeToolTip": "SixteenClothing\\ViewModels\\ProductVM.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T05:53:57.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "SixteenClothing\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "SixteenClothing\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T07:25:53.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SixteenClothing\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SixteenClothing\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T05:14:52.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260112062126_AddProductsTable.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Migrations\\20260112062126_AddProductsTable.cs",
+              "RelativeDocumentMoniker": "SixteenClothing\\Migrations\\20260112062126_AddProductsTable.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Migrations\\20260112062126_AddProductsTable.cs",
+              "RelativeToolTip": "SixteenClothing\\Migrations\\20260112062126_AddProductsTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T06:21:27.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SixteenClothingDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Contexts\\SixteenClothingDbContext.cs",
+              "RelativeDocumentMoniker": "SixteenClothing\\Contexts\\SixteenClothingDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Contexts\\SixteenClothingDbContext.cs",
+              "RelativeToolTip": "SixteenClothing\\Contexts\\SixteenClothingDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T05:44:48.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "SixteenClothing\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "SixteenClothing\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T05:54:36.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\appsettings.json",
+              "RelativeDocumentMoniker": "SixteenClothing\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\appsettings.json",
+              "RelativeToolTip": "SixteenClothing\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-12T05:38:28.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SixteenClothing\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SixteenClothing\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T05:14:12.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Program.cs",
+              "RelativeDocumentMoniker": "SixteenClothing\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Program.cs",
+              "RelativeToolTip": "SixteenClothing\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T04:58:57.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SixteenClothing.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\SixteenClothing.csproj",
+              "RelativeDocumentMoniker": "SixteenClothing\\SixteenClothing.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\SixteenClothing.csproj",
+              "RelativeToolTip": "SixteenClothing\\SixteenClothing.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-12T04:58:04.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "SixteenClothing\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "SixteenClothing\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T05:14:41.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SixteenClothing\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Sixteen Clothing Website\\16Clothing\\SixteenClothing\\SixteenClothing\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SixteenClothing\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAlwFwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T04:41:53.073Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
